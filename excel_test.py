@@ -9,4 +9,4 @@ print(text)
 
 
 # エクセルを上書きセーブする処理
-# book.save("./excel/translate.xlsx")
+# book.save("./excel/translate2.xlsx")

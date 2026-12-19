@@ -28,4 +28,4 @@ for index in count(2): # 無限ループ
     # B列の各行に結果(response.text)を書き込む
     sheet[f"B{index}"].value = response.text
 
-book.save("./excel/translate.xlsx")
+book.save("./excel/translate2.xlsx")
